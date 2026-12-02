@@ -70,9 +70,7 @@
       "um44",
       "um44-source",
       "um45",
-      "um45-source",
-      "umrawhide",
-      "umrawhide-source"
+      "um45-source"
     ]
   },
   {
@@ -95,7 +93,9 @@
       "terrarawhide-nvidia-source",
       "terrarawhide-multimedia",
       "terrarawhide-multimedia-source",
-      "terrarawhide-source"
+      "terrarawhide-source",
+      "umrawhide",
+      "umrawhide-source"
     ]
   }
 ]
