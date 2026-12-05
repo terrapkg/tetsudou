@@ -5,7 +5,7 @@
     "generate-types": "wrangler types"
   },
   "dependencies": {
-    "@hono/arktype-validator": "^2.0.1",
+    "@hono/arktype-validator": "^2.0.2",
     "arktype": "^2.2.10",
     "hono": "^4.13.22",
     "xml-js": "^1.6.11"

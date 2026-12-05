@@ -4,7 +4,7 @@
   "workspaces": {
     "": {
       "dependencies": {
-        "@hono/arktype-validator": "^2.0.1",
+        "@hono/arktype-validator": "^2.0.2",
         "arktype": "^2.2.10",
         "hono": "^4.13.22",
         "xml-js": "^1.6.11",
@@ -94,7 +94,7 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.28.2", "", { "os": "win32", "cpu": "x64" }, "sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g=="],
 
-    "@hono/arktype-validator": ["@hono/arktype-validator@2.0.1", "", { "peerDependencies": { "arktype": "2.1.29", "hono": "4.11.9" } }, "sha512-Z4PQFtzgbGneBap+TTViRIBAoUWbwEwg8PaKNqALAP6z9N2ksJI81PfcsSQNUzwtrn8LipkMvBb8/D9Pei2GJw=="],
+    "@hono/arktype-validator": ["@hono/arktype-validator@2.0.2", "", { "peerDependencies": { "arktype": ">=2.0.0-dev", "hono": ">=3.0.0" } }, "sha512-RPoQdAuCGUAGE/sLgkqNJq2jx9u7abVkgrKxgbXNT52ebryWTLocPxaWYsN5Qpo13Tq5/pu9+qW4WnvETM/jkA=="],
 
     "@img/colour": ["@img/colour@1.1.0", "", {}, "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ=="],
 
