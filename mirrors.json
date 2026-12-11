@@ -61,6 +61,16 @@
       "terra45-source",
       "terrael10",
       "terrael10-source",
+      "terrarawhide",
+      "terrarawhide-extras",
+      "terrarawhide-extras-source",
+      "terrarawhide-mesa",
+      "terrarawhide-mesa-source",
+      "terrarawhide-nvidia",
+      "terrarawhide-nvidia-source",
+      "terrarawhide-multimedia",
+      "terrarawhide-multimedia-source",
+      "terrarawhide-source",
       "um41",
       "um41-source",
       "um42",
@@ -73,29 +83,6 @@
       "um45-source",
       "umrawhide",
       "umrawhide-source"
-    ]
-  },
-  {
-    "id": "kiritanpo",
-    "name": "Kiritanpo",
-    "url": "kiritanpo-objects.fyralabs.com/{repo_id}",
-    "asn": 24940,
-    "continent": "EU",
-    "country": "DE",
-    "lat": 50.5597,
-    "lon": 6.7705,
-    "protocols": ["https"],
-    "repos": [
-      "terrarawhide",
-      "terrarawhide-extras",
-      "terrarawhide-extras-source",
-      "terrarawhide-mesa",
-      "terrarawhide-mesa-source",
-      "terrarawhide-nvidia",
-      "terrarawhide-nvidia-source",
-      "terrarawhide-multimedia",
-      "terrarawhide-multimedia-source",
-      "terrarawhide-source"
     ]
   }
 ]
