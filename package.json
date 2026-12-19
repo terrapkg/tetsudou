@@ -7,7 +7,7 @@
   "dependencies": {
     "@hono/arktype-validator": "^2.0.3",
     "arktype": "^3.0.6",
-    "hono": "^5.0.0",
+    "hono": "^5.0.3",
     "xml-js": "^1.6.11"
   },
   "devDependencies": {
