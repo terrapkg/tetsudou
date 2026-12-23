@@ -5,7 +5,7 @@
     "": {
       "dependencies": {
         "@hono/arktype-validator": "^2.0.3",
-        "arktype": "^3.0.6",
+        "arktype": "^3.0.11",
         "hono": "^5.0.3",
         "xml-js": "^1.6.11",
       },
@@ -220,7 +220,7 @@
 
     "agentkeepalive": ["agentkeepalive@4.6.0", "", { "dependencies": { "humanize-ms": "^1.2.1" } }, "sha512-kja8j7PjmncONqaTsB8fQ+wE2mSU2DJ9D4XKoJ5PFWIdRMa6SLSN1ff4mOr4jCbfRSsxR4keIiySJU0N9T5hIQ=="],
 
-    "arktype": ["arktype@3.0.6", "", { "bin": { "ark": "out/cli.js" } }, "sha512-LQRqvx5U2fatyrH9EPCqtv38UFfWAn83jWb7zBjg7ijVJuOuYMdp/qf3yZjaltHI7mnqf84p1pYOM089yKQr2Q=="],
+    "arktype": ["arktype@3.0.11", "", { "bin": { "ark": "out/cli.js" } }, "sha512-mkhguHJrbhTv6QOT4uJR4u/kvrSS33kpyU5ams9ZOTIQN6Nnv8OP3OjDFNjMd1PJJHsM+UYNqII0CO6t1TEknQ=="],
 
     "asynckit": ["asynckit@0.4.0", "", {}, "sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q=="],
 
